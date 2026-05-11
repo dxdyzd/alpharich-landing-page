@@ -1,0 +1,83 @@
+/* === Variabel Global & Tema === */
+:root {
+  /* Brand Alpharich */
+  --primary: #4f46e5;
+  --primary-hover: #3730a3;
+
+  /* Tema Terang (Default) */
+  --bg-color: #f8fafc;
+  --text-color: #1e293b;
+  --header-bg: #f8fafc;
+  --card-bg: rgba(255, 255, 255, 0.8); /* Efek glass */
+
+  /* Border & Shadow */
+  --border-color: #e2e8f0;
+  --shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* === Tema Gelap === */
+body.dark-mode {
+  --bg-color: #0f172a;
+  --text-color: #e2e8f0;
+  --header-bg: #1e293b;
+  --card-bg: rgba(30, 41, 59, 0.9);
+  --border-color: #334155;
+  --shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* === Terapkan Variabel ke Elemen === */
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header, footer {
+  background-color: var(--header-bg);
+  padding: 1rem 2rem;
+  text-align: center;
+}
+
+/* === Hero Section Modern dengan Gradien === */
+.hero {
+  background: linear-gradient(135deg, var(--primary), #7c3aed);
+  padding: 5rem 2rem;
+  color: white;
+  text-align: center;
+}
+
+/* === Card dengan Efek Glassmorphism === */
+.card {
+  background-color: var(--card-bg);
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border-color);
+  transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* === Gaya untuk Tombol Toggle === */
+#darkModeToggle {
+  background: none;
+  border: 1px solid var(--text-color);
+  color: var(--text-color);
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+#darkModeToggle:hover {
+  background-color: var(--text-color);
+  color: var(--bg-color);
+}

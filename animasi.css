@@ -1,0 +1,35 @@
+/* animasi.css */
+/* === Animasi Fade In Saat Halaman Dibuka === */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero h1 {
+  animation: fadeInUp 0.8s ease-out;
+}
+
+.hero p {
+  animation: fadeInUp 0.8s ease-out 0.2s both;
+}
+
+/* === Tombol CTA dengan Efek Hover === */
+.cta-button {
+  background: white;
+  color: var(--primary);
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background 0.3s ease, transform 0.2s ease; /* Transisi untuk efek hover */
+}
+
+.cta-button:hover {
+  background: #eef2ff;
+  transform: scale(1.05); /* Membesar sedikit saat dihover */
+}
